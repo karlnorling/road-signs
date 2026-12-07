@@ -253,9 +253,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/starlight@npm:^0.43.1":
-  version: 0.43.1
-  resolution: "@astrojs/starlight@npm:0.43.1"
+"@astrojs/starlight@npm:^0.43.2":
+  version: 0.43.2
+  resolution: "@astrojs/starlight@npm:0.43.2"
   dependencies:
     "@astrojs/markdown-satteri": "npm:^0.4.3"
     "@astrojs/mdx": "npm:^8.0.3"
@@ -290,7 +290,7 @@ __metadata:
   peerDependenciesMeta:
     "@astrojs/markdown-remark":
       optional: true
-  checksum: 10c0/d3eef260649e0ba0f76d138aeb16412371cfb30bdc0b0427daf261fbbae0f48ea43f30980ace3b03fe7662a1fd86a8dc540e30c9cc4492d899e8fdf67dc6df98
+  checksum: 10c0/2916dc346c85c53d5f8f541a0f8de499a9f0a17439da9334508c9b1dca83e9536352e4d9f739b2f0137462aa91cd0489e37f27c56aaa60f965e00814cb8e34d3
   languageName: node
   linkType: hard
 
@@ -3698,7 +3698,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@road-signs-docs/app@workspace:apps/docs"
   dependencies:
-    "@astrojs/starlight": "npm:^0.43.1"
+    "@astrojs/starlight": "npm:^0.43.2"
     "@road-signs/core": "workspace:*"
     "@road-signs/us": "workspace:*"
     "@typescript/native": "npm:typescript@^7.0.2"
