@@ -11,7 +11,7 @@
     "type-check": "astro check"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.43.1",
+    "@astrojs/starlight": "^0.43.2",
     "@road-signs/core": "workspace:*",
     "@road-signs/us": "workspace:*",
     "astro": "^7.4.13"
