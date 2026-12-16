@@ -9137,14 +9137,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^14.0.8":
-  version: 14.0.8
-  resolution: "glob@npm:14.0.8"
+"glob@npm:^15.0.0":
+  version: 15.0.0
+  resolution: "glob@npm:15.0.0"
   dependencies:
-    minimatch: "npm:^11.0.8"
-    minipass: "npm:^7.1.3"
-    path-scurry: "npm:^3.0.0"
-  checksum: 10c0/c852e11935b3c1c28e2208633deeacebf1f1e3ee54edbd66c160ca706836e10804dfb1db2a524ec7ec3cad1cf08f2ad51a43bff774bf5bb72b3dd7cfc6da37a5
+    minimatch: "npm:^11.0.5"
+    path-scurry: "npm:^4.1.0"
+  checksum: 10c0/b31eb85d626c005aa511974780dfd720e733339fff38387571d60bc70ae925fe9e7084516df37ef465eec6f1271d0450a3eeaf9ad2b952d612ddeb9d9dbe38ca
   languageName: node
   linkType: hard
 
@@ -11879,13 +11878,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "path-scurry@npm:3.0.0"
-  dependencies:
-    lru-cache: "npm:^11.0.0"
-    minipass: "npm:^7.1.2"
-  checksum: 10c0/3256223b51952732bc5460f574143d7d9904cd6d68fac3072906162c90e9f27fdf6f3fe812287e65a876f92d73c12a58368b28749ed07a58bdb04dc76f60a938
+"path-scurry@npm:^4.1.0":
+  version: 4.1.1
+  resolution: "path-scurry@npm:4.1.1"
+  checksum: 10c0/0312241264dae2e86a7c8a5be4d242d083eb13874f424c8d3567934484a218126f7afee88b7fa03c8e79a5f5a7e57530dd5adf473597e9dec1bff30519f88b74
   languageName: node
   linkType: hard
 
@@ -12288,7 +12284,7 @@ __metadata:
     "@types/node": "npm:^26.6.11"
     "@types/potrace": "npm:^2.1.5"
     "@typescript/native": "npm:typescript@^7.0.2"
-    glob: "npm:^14.0.8"
+    glob: "npm:^15.0.0"
     lefthook: "npm:^2.3.1"
     node-html-parser: "npm:^9.0.14"
     oxfmt: "npm:^0.81.0"
@@ -12827,14 +12823,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:^1.3.0":
-  version: 1.3.0
-  resolution: "source-map-js@npm:1.3.0"
-  checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
-  languageName: node
-  linkType: hard
-
-"source-map-js@npm:^1.2.4":
+"source-map-js@npm:^1.2.4, source-map-js@npm:^1.3.0":
   version: 1.3.0
   resolution: "source-map-js@npm:1.3.0"
   checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
