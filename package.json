@@ -45,7 +45,7 @@
     "@types/node": "^26.6.12",
     "@types/potrace": "^2.1.5",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "glob": "^15.0.3",
+    "glob": "^15.0.5",
     "lefthook": "^2.3.2",
     "node-html-parser": "^9.0.22",
     "oxfmt": "^0.82.0",
