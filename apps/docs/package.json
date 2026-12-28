@@ -14,7 +14,7 @@
     "@astrojs/starlight": "^0.43.3",
     "@road-signs/core": "workspace:*",
     "@road-signs/us": "workspace:*",
-    "astro": "^7.5.1"
+    "astro": "^7.5.2"
   },
   "devDependencies": {
     "@typescript/native": "npm:typescript@^7.0.2",
